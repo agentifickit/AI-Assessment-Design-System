@@ -2,18 +2,18 @@ import type { TokenRow } from '../types/system';
 
 export const primitiveNeutral: TokenRow[] = [
 { name: '--neutral-00', value: '#ffffff', usage: 'Pure surface. Light-mode cards and panels.' },
-{ name: '--neutral-25', value: '#fcfcfb', usage: 'Barely-there tint. Print and export backgrounds.' },
-{ name: '--neutral-50', value: '#fafaf8', usage: 'Light-mode application canvas.' },
-{ name: '--neutral-100', value: '#f4f4f1', usage: 'Subtle and sunken surfaces, table headers.' },
-{ name: '--neutral-200', value: '#eaeae6', usage: 'Hairline dividers inside a surface.' },
-{ name: '--neutral-300', value: '#dcdcd7', usage: 'Default border. Inputs, cards, panels.' },
-{ name: '--neutral-400', value: '#bfbfb8', usage: 'Strong border, disabled foreground.' },
-{ name: '--neutral-500', value: '#97968e', usage: 'Non-text UI marks only. 2.6:1 on white.' },
-{ name: '--neutral-600', value: '#71706a', usage: 'Muted text. 4.6:1 on white.' },
-{ name: '--neutral-700', value: '#56554f', usage: 'Secondary text. 7.4:1 on white.' },
-{ name: '--neutral-800', value: '#3a3934', usage: 'High-emphasis marks, human-provenance rules.' },
-{ name: '--neutral-900', value: '#232220', usage: 'Primary text. 14.8:1 on white.' },
-{ name: '--neutral-950', value: '#141312', usage: 'Scrim base, dark-mode reference black.' }];
+{ name: '--neutral-25', value: '#fbfcfd', usage: 'Barely-there tint. Print and export backgrounds.' },
+{ name: '--neutral-50', value: '#f9fafb', usage: 'Light-mode application canvas.' },
+{ name: '--neutral-100', value: '#f3f4f6', usage: 'Subtle and sunken surfaces, table headers.' },
+{ name: '--neutral-200', value: '#e8eaed', usage: 'Hairline dividers inside a surface.' },
+{ name: '--neutral-300', value: '#d9dce1', usage: 'Default border. Inputs, cards, panels.' },
+{ name: '--neutral-400', value: '#babfc7', usage: 'Strong border, disabled foreground.' },
+{ name: '--neutral-500', value: '#8f96a2', usage: 'Non-text UI marks only. 2.6:1 on white.' },
+{ name: '--neutral-600', value: '#68707f', usage: 'Muted text. 4.6:1 on white.' },
+{ name: '--neutral-700', value: '#4f5561', usage: 'Secondary text. 7.4:1 on white.' },
+{ name: '--neutral-800', value: '#353941', usage: 'High-emphasis marks, human-provenance rules.' },
+{ name: '--neutral-900', value: '#1f2227', usage: 'Primary text. 14.8:1 on white.' },
+{ name: '--neutral-950', value: '#121316', usage: 'Scrim base, dark-mode reference black.' }];
 
 
 export const primitiveOrange: TokenRow[] = [
@@ -22,7 +22,7 @@ export const primitiveOrange: TokenRow[] = [
 { name: '--orange-200', value: '#fbb396', usage: 'Chart accent, disabled accent surface.' },
 { name: '--orange-300', value: '#f97b4a', usage: 'Dark-mode hover accent.' },
 { name: '--orange-400', value: '#fa7440', usage: 'Dark-mode accent solid and focus ring.' },
-{ name: '--orange-500', value: '#f6521f', usage: 'Light-mode accent solid and focus ring.', note: '3.4:1 on white — background only, never accent text.' },
+{ name: '--orange-500', value: '#ff4c00', usage: 'The one signal orange: light-mode accent solid, active marker, live status and focus ring.', note: '3.3:1 on white — background only, never accent text.' },
 { name: '--orange-600', value: '#c2400f', usage: 'Primary button hover.' },
 { name: '--orange-700', value: '#9a330c', usage: 'Accent text and accent icons. 6.9:1 on white.' },
 { name: '--orange-800', value: '#7a2a0c', usage: 'Pressed accent, accent text on tinted surfaces.' },
@@ -30,24 +30,24 @@ export const primitiveOrange: TokenRow[] = [
 
 
 export const semanticSurface: TokenRow[] = [
-{ name: '--canvas', value: '#fafaf8', dark: '#100f0e', usage: 'Application background behind all panels.' },
-{ name: '--surface', value: '#ffffff', dark: '#1a1917', usage: 'Standard panel, card, and table surface.' },
-{ name: '--surface-subtle', value: '#f4f4f1', dark: '#222120', usage: 'Table headers, footers, inset groupings.' },
-{ name: '--surface-sunken', value: '#f4f4f1', dark: '#151413', usage: 'Verbatim records and source events. Reads as recessed.' },
-{ name: '--surface-raised', value: '#ffffff', dark: '#262523', usage: 'Popovers, dialogs, toasts. In dark mode it lightens rather than adding shadow.' },
-{ name: '--surface-interactive-hover', value: '#f4f4f1', dark: '#2b2a27', usage: 'Row and control hover.' },
-{ name: '--surface-interactive-active', value: '#eaeae6', dark: '#34322f', usage: 'Pressed and current-page states.' },
+{ name: '--canvas', value: '#f9fafb', dark: '#0f0f10', usage: 'Application background behind all panels.' },
+{ name: '--surface', value: '#ffffff', dark: '#18191b', usage: 'Standard panel, card, and table surface.' },
+{ name: '--surface-subtle', value: '#f3f4f6', dark: '#212122', usage: 'Table headers, footers, inset groupings.' },
+{ name: '--surface-sunken', value: '#f3f4f6', dark: '#141415', usage: 'Verbatim records and source events. Reads as recessed.' },
+{ name: '--surface-raised', value: '#ffffff', dark: '#242527', usage: 'Popovers, dialogs, toasts. In dark mode it lightens rather than adding shadow.' },
+{ name: '--surface-interactive-hover', value: '#f3f4f6', dark: '#292a2d', usage: 'Row and control hover.' },
+{ name: '--surface-interactive-active', value: '#e8eaed', dark: '#313235', usage: 'Pressed and current-page states.' },
 { name: '--surface-selected', value: '#fef1ec', dark: '#2e1c12', usage: 'Selected table row or list item. Paired with a left marker.' },
-{ name: '--overlay-scrim', value: 'rgba(20,19,18,0.42)', dark: 'rgba(0,0,0,0.62)', usage: 'Behind modals and critical overlays.' }];
+{ name: '--overlay-scrim', value: 'rgba(18,19,22,0.42)', dark: 'rgba(0,0,0,0.62)', usage: 'Behind modals and critical overlays.' }];
 
 
 export const semanticForeground: TokenRow[] = [
-{ name: '--fg-primary', value: '#232220', dark: '#f2f1ee', usage: 'Body and heading text.', note: '14.8:1 light, 15.6:1 dark' },
-{ name: '--fg-secondary', value: '#56554f', dark: '#c4c2bc', usage: 'Supporting prose, table cells.', note: '7.4:1 light, 9.7:1 dark' },
-{ name: '--fg-muted', value: '#71706a', dark: '#9b9992', usage: 'Metadata, timestamps, hints.', note: '4.6:1 light, 5.4:1 dark. Never for decision-critical text.' },
-{ name: '--fg-disabled', value: '#bfbfb8', dark: '#605e59', usage: 'Disabled control labels. Always paired with a disabled state, never alone.' },
-{ name: '--fg-on-accent', value: '#ffffff', dark: '#1a0d06', usage: 'Text on the accent solid.', note: '4.6:1 on orange-500, 8.9:1 on orange-400' },
-{ name: '--fg-on-inverse', value: '#f4f4f1', dark: '#232220', usage: 'Text on inverse surfaces.' }];
+{ name: '--fg-primary', value: '#1f2227', dark: '#f0f1f4', usage: 'Body and heading text.', note: '14.8:1 light, 15.6:1 dark' },
+{ name: '--fg-secondary', value: '#4f5561', dark: '#bfc2c8', usage: 'Supporting prose, table cells.', note: '7.4:1 light, 9.7:1 dark' },
+{ name: '--fg-muted', value: '#68707f', dark: '#9599a0', usage: 'Metadata, timestamps, hints.', note: '4.6:1 light, 5.4:1 dark. Never for decision-critical text.' },
+{ name: '--fg-disabled', value: '#babfc7', dark: '#5c5e63', usage: 'Disabled control labels. Always paired with a disabled state, never alone.' },
+{ name: '--fg-on-accent', value: '#ffffff', dark: '#1a0d06', usage: 'Text on the accent solid.', note: '3.3:1 on orange-500, 8.9:1 on orange-400' },
+{ name: '--fg-on-inverse', value: '#f3f4f6', dark: '#1f2227', usage: 'Text on inverse surfaces.' }];
 
 
 export const semanticStatus: TokenRow[] = [
@@ -55,16 +55,16 @@ export const semanticStatus: TokenRow[] = [
 { name: '--success-fg / -bg / -border', value: '#1a5c39 / #ecf7f0 / #bfdecb', dark: '#7cc79c / #10241a / #245239', usage: 'Save confirmed, connection restored, submission received.' },
 { name: '--warning-fg / -bg / -border', value: '#7a4f0c / #fdf6e6 / #f0d99b', dark: '#e0b45c / #2a2010 / #574220', usage: 'Unstable connection, queued changes, approaching time limit.' },
 { name: '--danger-fg / -bg / -border', value: '#86241c / #fdf0ef / #f2c1bc', dark: '#ee9086 / #2c1512 / #5c2a24', usage: 'Failed action, destructive confirmation, data at risk.' },
-{ name: '--neutral-status-*', value: '#56554f / #f4f4f1 / #dcdcd7', dark: '#c4c2bc / #26251f / #3d3b37', usage: 'Inert status: draft, archived, scheduled.' }];
+{ name: '--neutral-status-*', value: '#4f5561 / #f3f4f6 / #d9dce1', dark: '#bfc2c8 / #22252a / #393b3f', usage: 'Inert status: draft, archived, scheduled.' }];
 
 
 export const semanticProvenance: TokenRow[] = [
 { name: '--ai-fg', value: '#4a4370', dark: '#b6aede', usage: 'AI attribution label and icon. 8.1:1 on the AI surface.' },
 { name: '--ai-bg', value: '#f4f2fa', dark: '#1d1b2b', usage: 'Background of AI-authored regions.' },
 { name: '--ai-border', value: '#b9b3cf', dark: '#423c63', usage: 'The 2px left rule on every AI-authored block.' },
-{ name: '--human-fg', value: '#232220', dark: '#f2f1ee', usage: 'Reviewer decision text. Full-weight, full-contrast.' },
-{ name: '--human-bg', value: '#ffffff', dark: '#1a1917', usage: 'Solid surface for accountable conclusions.' },
-{ name: '--human-border', value: '#3a3934', dark: '#85827a', usage: 'The 2px left rule on reviewer decisions. Darker than any AI rule.' }];
+{ name: '--human-fg', value: '#1f2227', dark: '#f0f1f4', usage: 'Reviewer decision text. Full-weight, full-contrast.' },
+{ name: '--human-bg', value: '#ffffff', dark: '#18191b', usage: 'Solid surface for accountable conclusions.' },
+{ name: '--human-border', value: '#353941', dark: '#7e828a', usage: 'The 2px left rule on reviewer decisions. Darker than any AI rule.' }];
 
 
 export const componentTokens: TokenRow[] = [
@@ -72,6 +72,8 @@ export const componentTokens: TokenRow[] = [
 { name: '--btn-primary-border', value: '→ --action-button-border', usage: 'Primary button hairline, darker than the fill; a lighter rim in dark mode.' },
 { name: '--btn-secondary-border', value: '→ --border-default', usage: 'Secondary button outline.' },
 { name: '--input-border-focus', value: '→ --accent-border', usage: 'Focused input outline.' },
+{ name: '--field-focus-border', value: '→ --focus-ring', usage: 'A focused field\'s own border: text fields, text areas, selects, search, the composer.' },
+{ name: '--field-focus-halo', value: '→ --focus-ring at 16%', usage: 'The soft 3px halo round a focused field, with no gap. Buttons, tabs and links keep the keyboard-only ring.' },
 { name: '--msg-user-bg', value: '→ --surface-subtle', usage: 'User message inset block.' },
 { name: '--msg-assistant-rule', value: '→ --ai-border', usage: 'Left rule on assistant messages.' },
 { name: '--table-row-hover', value: '→ --surface-interactive-hover', usage: 'Reviewer queue row hover.' },

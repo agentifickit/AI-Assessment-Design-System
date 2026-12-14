@@ -132,7 +132,7 @@ export const PromptComposer = forwardRef<HTMLTextAreaElement, PromptComposerProp
           data-live={state === 'streaming' || undefined}
           className={cn(
             'composer-surface rounded-xl border bg-[var(--input-bg)]',
-            over ? 'border-danger-solid' : 'border-line focus-within:border-accent-border',
+            over ? 'border-danger-solid' : 'border-line focus-within:border-[var(--field-focus-border)]',
             blocked ? 'bg-surface-subtle' : 'shadow-[var(--shadow-composer)]'
           )}>
           {context ?

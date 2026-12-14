@@ -57,10 +57,15 @@ export function Field({
 
 export const controlBase =
 'w-full rounded-sm border bg-[var(--input-bg)] text-13 text-fg-primary placeholder:text-fg-muted ' +
-'transition-[border-color,background-color] duration-100 ease-enter ' +
+'transition-[border-color,background-color,box-shadow] duration-100 ease-enter ' +
+// A focused field gets a soft halo and no gapped ring (Decision Log 2026-12-04, decision 1a).
+'focus:outline-none focus:shadow-[0_0_0_3px_var(--field-focus-halo)] ' +
 'disabled:cursor-not-allowed disabled:bg-surface-subtle disabled:text-fg-disabled ' +
 'read-only:bg-surface-subtle';
 
 export function controlBorder(error?: boolean): string {
-  return error ? 'border-danger-solid' : 'border-line hover:border-line-strong';
+  // An error field keeps its red border while focused; any other turns orange.
+  return error ?
+  'border-danger-solid' :
+  'border-line hover:border-line-strong focus:border-[var(--field-focus-border)]';
 }

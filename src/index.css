@@ -13,27 +13,32 @@
    Tier 1 — PRIMITIVE TOKENS. Raw values. Reference nothing.
    ============================================================ */
 :root {
-  /* Neutral — warm cast (hue ~40) */
+  /* Neutral — cool cast: the website's blue-grey at Ledger's lightness steps,
+     so contrast matches the old warm ramp step for step (Decision Log
+     2026-12-04, decision 2). 25 is derived the same way: the cool hue at
+     the old 25's OKLCH lightness. */
   --neutral-00: #ffffff;
-  --neutral-25: #fcfcfb;
-  --neutral-50: #fafaf8;
-  --neutral-100: #f4f4f1;
-  --neutral-200: #eaeae6;
-  --neutral-300: #dcdcd7;
-  --neutral-400: #bfbfb8;
-  --neutral-500: #97968e;
-  --neutral-600: #71706a;
-  --neutral-700: #56554f;
-  --neutral-800: #3a3934;
-  --neutral-900: #232220;
-  --neutral-950: #141312;
-  /* Signal orange — brand accent */
+  --neutral-25: #fbfcfd;
+  --neutral-50: #f9fafb;
+  --neutral-100: #f3f4f6;
+  --neutral-200: #e8eaed;
+  --neutral-300: #d9dce1;
+  --neutral-400: #babfc7;
+  --neutral-500: #8f96a2;
+  --neutral-600: #68707f;
+  --neutral-700: #4f5561;
+  --neutral-800: #353941;
+  --neutral-900: #1f2227;
+  --neutral-950: #121316;
+  /* Signal orange — brand accent. #ff4c00 is the one signal orange: the
+     active marker, live status and focus (Decision Log 2026-12-04,
+     decision 1). Buttons keep the deeper action-button fill below. */
   --orange-50: #fef1ec;
   --orange-100: #fde3d8;
   --orange-200: #fbb396;
   --orange-300: #f97b4a;
   --orange-400: #fa7440;
-  --orange-500: #f6521f;
+  --orange-500: #ff4c00;
   --orange-600: #c2400f;
   --orange-700: #9a330c;
   --orange-800: #7a2a0c;
@@ -79,12 +84,6 @@
   --violet-500: #6e64a0;
   --violet-600: #5b5288;
   --violet-700: #4a4370;
-  /* Plum — reviewer disagreement */
-  --plum-50: #fbf0f6;
-  --plum-100: #f4dfeb;
-  --plum-200: #e6bed6;
-  --plum-600: #8e3a6b;
-  --plum-700: #742f57;
   /* Teal — overridden interpretation */
   --teal-50: #eaf5f4;
   --teal-100: #d6edeb;
@@ -150,13 +149,13 @@
      it should barely register, about 1.15:1 on the surface. The live dots
      are AI violet, the hue of the assistant's mark and rules, so orange
      stays with what the person acts on. */
-  --dot-field-dot: #edece8;
+  --dot-field-dot: #eaecf0;
   --dot-field-live: var(--violet-500);
   --surface-inverse: var(--neutral-900);
   --surface-interactive-hover: var(--neutral-100);
   --surface-interactive-active: var(--neutral-200);
   --surface-selected: var(--orange-50);
-  --overlay-scrim: rgba(20, 19, 18, 0.42);
+  --overlay-scrim: rgba(18, 19, 22, 0.42);
   /* Foreground */
   --fg-primary: var(--neutral-900);
   --fg-secondary: var(--neutral-700);
@@ -170,23 +169,23 @@
   --border-strong-c: var(--neutral-400);
   --border-inverse: var(--neutral-700);
   /* Brand accent — NON-TEXT ONLY. 3:1 governs: focus rings, markers,
-     borders, the live-session dot, chart accents. #f6521f on white is
-     3.4:1, which passes 3:1 and fails 4.5:1. Never put text on it. */
+     borders, the live-session dot, chart accents. #ff4c00 on white is
+     3.3:1, which passes 3:1 and fails 4.5:1. Never put text on it. */
   --brand-accent: var(--orange-500);
   --brand-accent-hover: var(--orange-600);
   --brand-accent-subtle: var(--orange-50);
   --brand-accent-fg: var(--orange-700);
   /* Primary action — CARRIES TEXT. 4.5:1 governs. The surface stays the
      bright signal orange; the INK is what makes it pass. Near-black on
-     orange-500 is 5.0:1, where white on the same orange is only 3.4:1.
+     orange-500 is 5.1:1, where white on the same orange is only 3.3:1.
      Interaction brightens rather than deepens, so contrast improves as
-     the button is engaged: base 5.0:1, hover 6.2:1, active 6.5:1.
+     the button is engaged: base 5.1:1, hover 6.2:1, active 6.5:1.
      Checkbox, Toggle, the Stepper marker and a solid Tag use it. Buttons
      use the deeper action-button fill below (DS-48). */
   --action-primary: var(--orange-500);
   --action-primary-hover: var(--orange-400);
   --action-primary-active: var(--orange-300);
-  --action-primary-fg: #1c1c1a;
+  --action-primary-fg: #1b1c1e;
   /* Action button — CARRIES A WHITE LABEL. 4.5:1 governs at every stop.
      A top-lit gradient, a darker hairline, an inner highlight along the top
      edge and a warm contact shadow (DS-48, after Cloudflare's buttons).
@@ -263,9 +262,11 @@
   --ev-unmeasured-fg: var(--neutral-600);
   --ev-unmeasured-bg: transparent;
   --ev-unmeasured-border: var(--neutral-400);
-  --ev-disagreement-fg: var(--plum-700);
-  --ev-disagreement-bg: var(--plum-50);
-  --ev-disagreement-border: var(--plum-200);
+  /* Plum is retired: disagreement is a neutral badge told apart by its own
+     glyph (Decision Log 2026-12-04, decision 3). */
+  --ev-disagreement-fg: var(--neutral-700);
+  --ev-disagreement-bg: var(--neutral-100);
+  --ev-disagreement-border: var(--neutral-300);
   --ev-overridden-fg: var(--teal-700);
   --ev-overridden-bg: var(--teal-50);
   --ev-overridden-border: var(--teal-200);
@@ -279,16 +280,19 @@
   --viz-1: #1d4fd7;
   --viz-2: #b7791f;
   --viz-3: #0e6f6b;
-  --viz-4: #8e3a6b;
-  --viz-5: #56554f;
+  /* 4 and 5: brown and grey 800 (Decision Log 2026-12-04, decision 6);
+     every pair stays at least 12.5 apart (CIEDE2000) under simulated
+     deuteranopia, protanopia and tritanopia. */
+  --viz-4: #7a5230;
+  --viz-5: var(--neutral-800);
   --viz-empty: var(--neutral-200);
   /* Elevation */
-  --shadow-popover: 0 1px 2px rgba(20, 19, 18, 0.06), 0 4px 12px rgba(20, 19, 18, 0.08);
-  --shadow-dialog: 0 2px 4px rgba(20, 19, 18, 0.06), 0 8px 24px rgba(20, 19, 18, 0.12);
-  --shadow-toast: 0 1px 2px rgba(20, 19, 18, 0.08), 0 6px 16px rgba(20, 19, 18, 0.1);
-  --shadow-sticky: 0 1px 0 rgba(20, 19, 18, 0.04);
+  --shadow-popover: 0 1px 2px rgba(18, 19, 22, 0.06), 0 4px 12px rgba(18, 19, 22, 0.08);
+  --shadow-dialog: 0 2px 4px rgba(18, 19, 22, 0.06), 0 8px 24px rgba(18, 19, 22, 0.12);
+  --shadow-toast: 0 1px 2px rgba(18, 19, 22, 0.08), 0 6px 16px rgba(18, 19, 22, 0.1);
+  --shadow-sticky: 0 1px 0 rgba(18, 19, 22, 0.04);
   /* The copilot composer: a surface that sits just above the thread (DS-22) */
-  --shadow-composer: 0 1px 2px rgba(20, 19, 18, 0.04), 0 2px 8px rgba(20, 19, 18, 0.05);
+  --shadow-composer: 0 1px 2px rgba(18, 19, 22, 0.04), 0 2px 8px rgba(18, 19, 22, 0.05);
 }
 /* ============================================================
    Tier 2 — SEMANTIC TOKENS. Dark theme.
@@ -296,27 +300,30 @@
    ============================================================ */
 [data-theme='dark'] {
   color-scheme: dark;
-  --canvas: #100f0e;
-  --surface: #1a1917;
-  --surface-subtle: #222120;
-  --surface-sunken: #151413;
-  --dot-field-dot: #242321;
+  /* Greys: the warm values moved to the cool ramp's hue at their own OKLCH
+     lightness and chroma, so contrast is unchanged. No decision covers dark
+     mode; this follows decision 2's method (2026-12-04). */
+  --canvas: #0f0f10;
+  --surface: #18191b;
+  --surface-subtle: #212122;
+  --surface-sunken: #141415;
+  --dot-field-dot: #222325;
   --dot-field-live: #8b82c4;
-  --surface-raised: #262523;
+  --surface-raised: #242527;
   --surface-inverse: var(--neutral-100);
-  --surface-interactive-hover: #2b2a27;
-  --surface-interactive-active: #34322f;
+  --surface-interactive-hover: #292a2d;
+  --surface-interactive-active: #313235;
   --surface-selected: #2e1c12;
   --overlay-scrim: rgba(0, 0, 0, 0.62);
-  --fg-primary: #f2f1ee;
-  --fg-secondary: #c4c2bc;
-  --fg-muted: #9b9992;
-  --fg-disabled: #605e59;
+  --fg-primary: #f0f1f4;
+  --fg-secondary: #bfc2c8;
+  --fg-muted: #9599a0;
+  --fg-disabled: #5c5e63;
   --fg-on-accent: #1a0d06;
   --fg-on-inverse: var(--neutral-900);
-  --border-subtle: #2c2b28;
-  --border-default: #3d3b37;
-  --border-strong-c: #56534d;
+  --border-subtle: #2a2b2e;
+  --border-default: #393b3f;
+  --border-strong-c: #505359;
   --border-inverse: var(--neutral-300);
   /* Dark mode already passes by inverting polarity: near-black text on a
      light orange surface. #1a0d06 on #fa7440 is 6.9:1. */
@@ -326,7 +333,7 @@
   --brand-accent-fg: #fb8657;
   --action-primary: var(--orange-400);
   --action-primary-hover: #fb8657;
-  --action-primary-active: #f6521f;
+  --action-primary-active: var(--orange-500);
   --action-primary-fg: #1a0d06;
   /* The action button keeps its light-theme stops. On a dark surface a
      lighter rim replaces the darker hairline, and the shadow goes black. */
@@ -339,7 +346,7 @@
   --action-button-text-shadow: 0 1px 0 rgb(78 27 7 / 0.3);
   --accent-solid: var(--brand-accent);
   --accent-solid-hover: var(--brand-accent-hover);
-  --accent-solid-active: #f6521f;
+  --accent-solid-active: var(--orange-500);
   --accent-fg: var(--brand-accent-fg);
   --accent-border: var(--brand-accent);
   --accent-bg: var(--brand-accent-subtle);
@@ -362,51 +369,57 @@
   --danger-bg: #2c1512;
   --danger-border: #5c2a24;
   --danger-solid: var(--red-500);
-  --neutral-status-fg: #c4c2bc;
-  --neutral-status-bg: #26251f;
-  --neutral-status-border: #3d3b37;
+  --neutral-status-fg: #bfc2c8;
+  --neutral-status-bg: #22252a;
+  --neutral-status-border: #393b3f;
   --ai-fg: #b6aede;
   --ai-bg: #1d1b2b;
   --ai-border: #423c63;
-  --human-fg: #f2f1ee;
-  --human-bg: #1a1917;
-  --human-border: #85827a;
+  --human-fg: #f0f1f4;
+  --human-bg: #18191b;
+  --human-border: #7e828a;
   --ev-positive-fg: #7cc79c;
   --ev-positive-bg: #10241a;
   --ev-positive-border: #245239;
   --ev-development-fg: #9dbcfb;
   --ev-development-bg: #14203a;
   --ev-development-border: #294478;
-  --ev-neutral-fg: #c4c2bc;
-  --ev-neutral-bg: #26251f;
-  --ev-neutral-border: #3d3b37;
+  --ev-neutral-fg: #bfc2c8;
+  --ev-neutral-bg: #22252a;
+  --ev-neutral-border: #393b3f;
   --ev-incomplete-fg: #e0b45c;
   --ev-incomplete-bg: #2a2010;
   --ev-incomplete-border: #574220;
-  --ev-invalid-fg: #9b9992;
-  --ev-invalid-bg: #1d1c1a;
-  --ev-invalid-border: #3d3b37;
-  --ev-unmeasured-fg: #9b9992;
+  --ev-invalid-fg: #9599a0;
+  --ev-invalid-bg: #1b1c1e;
+  --ev-invalid-border: #393b3f;
+  --ev-unmeasured-fg: #9599a0;
   --ev-unmeasured-bg: transparent;
-  --ev-unmeasured-border: #56534d;
-  --ev-disagreement-fg: #dda3c5;
-  --ev-disagreement-bg: #2a1521;
-  --ev-disagreement-border: #5c2c47;
+  --ev-unmeasured-border: #505359;
+  --ev-disagreement-fg: #bfc2c8;
+  --ev-disagreement-bg: #22252a;
+  --ev-disagreement-border: #393b3f;
   --ev-overridden-fg: #7fc9c5;
   --ev-overridden-bg: #0f2524;
   --ev-overridden-border: #1f5451;
-  --ev-approved-fg: #f2f1ee;
-  --ev-approved-bg: #2b2a27;
-  --ev-approved-border: #b0ada5;
+  --ev-approved-fg: #f0f1f4;
+  --ev-approved-bg: #292a2d;
+  --ev-approved-border: #a9adb5;
   --ev-escalation-fg: #ee9086;
   --ev-escalation-bg: #2c1512;
   --ev-escalation-border: #5c2a24;
   --viz-1: #6f9bf5;
   --viz-2: #d6a03a;
   --viz-3: #45a8a3;
-  --viz-4: #cd82ab;
-  --viz-5: #a5a29a;
-  --viz-empty: #2c2b28;
+  /* Derived (no decision covers dark mode): brown at the light brown's hue
+     and chroma, 4.4:1 on the surface. 5 is grey 400, 9.5:1: Pulkit asked
+     for a mid grey (2026-12-14); grey 500 sat 1.4 from teal under
+     deuteranopia, grey 400 sits 9.1 from it under protanopia. Brown stays
+     at least 14.6 from every colour; blue and teal, kept, are 7.4 apart
+     under tritanopia, as before. */
+  --viz-4: #a07654;
+  --viz-5: var(--neutral-400);
+  --viz-empty: #2a2b2e;
   --shadow-popover: 0 1px 2px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(0, 0, 0, 0.45);
   --shadow-dialog: 0 2px 4px rgba(0, 0, 0, 0.5), 0 8px 24px rgba(0, 0, 0, 0.55);
   --shadow-toast: 0 1px 2px rgba(0, 0, 0, 0.5), 0 6px 16px rgba(0, 0, 0, 0.5);
@@ -432,6 +445,11 @@
   --input-bg: var(--surface);
   --input-border: var(--border-default);
   --input-border-focus: var(--accent-border);
+  /* A focused field: its own border turns orange with a soft 3px halo and
+     no gap (Decision Log 2026-12-04, decision 1a). Buttons, tabs and links
+     keep the keyboard-only ring in the base layer below. */
+  --field-focus-border: var(--focus-ring);
+  --field-focus-halo: color-mix(in srgb, var(--focus-ring) 16%, transparent);
   --input-fg-placeholder: var(--fg-muted);
   --msg-user-bg: var(--surface-subtle);
   --msg-user-border: var(--border-default);
@@ -524,7 +542,7 @@ body {
 }
 [data-theme='dark'] ::selection {
   background: #4a2412;
-  color: #f2f1ee;
+  color: #f0f1f4;
 }
 /* The action button's surface (DS-48), shared by Button primary,
    IconButton solid, SplitButton and the composer's send button. The
@@ -765,7 +783,7 @@ body {
 .composer-surface:focus-within {
   box-shadow:
     var(--shadow-composer),
-    0 0 0 3px color-mix(in srgb, var(--accent-border) 16%, transparent);
+    0 0 0 3px var(--field-focus-halo);
 }
 .composer-surface[data-live="true"]::before {
   content: '';
