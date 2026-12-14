@@ -412,12 +412,13 @@
   --viz-2: #d6a03a;
   --viz-3: #45a8a3;
   /* Derived (no decision covers dark mode): brown at the light brown's hue
-     and chroma, and grey 300, mirroring grey 800 in light. At least 4.3:1
-     on the surface; pairs with 4 or 5 stay at least 14.6 apart under all
-     three simulations (blue and teal, kept, are 7.4 apart under
-     tritanopia, as before). */
+     and chroma, 4.4:1 on the surface. 5 is grey 400, 9.5:1: Pulkit asked
+     for a mid grey (2026-12-14); grey 500 sat 1.4 from teal under
+     deuteranopia, grey 400 sits 9.1 from it under protanopia. Brown stays
+     at least 14.6 from every colour; blue and teal, kept, are 7.4 apart
+     under tritanopia, as before. */
   --viz-4: #a07654;
-  --viz-5: var(--neutral-300);
+  --viz-5: var(--neutral-400);
   --viz-empty: #2a2b2e;
   --shadow-popover: 0 1px 2px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(0, 0, 0, 0.45);
   --shadow-dialog: 0 2px 4px rgba(0, 0, 0, 0.5), 0 8px 24px rgba(0, 0, 0, 0.55);
