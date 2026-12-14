@@ -24,7 +24,7 @@ export const contrastGroups: ContrastGroup[] = [
   id: 'action',
   label: 'Primary action',
   note:
-  'The reason this group exists. Signal orange (#f6521f) carries only 3.4:1 against white, so the fix is the ink rather than the ramp: near-black on the same bright orange reaches 5.0:1. Interaction brightens the surface, so contrast rises as the control is engaged. Buttons moved to the deeper action-button fill (DS-48, next group); these pairs still govern the labelled controls that keep the signal orange.',
+  'The reason this group exists. Signal orange (#ff4c00) carries only 3.3:1 against white, so the fix is the ink rather than the ramp: near-black on the same bright orange reaches 5.0:1. Interaction brightens the surface, so contrast rises as the control is engaged. Buttons moved to the deeper action-button fill (DS-48, next group); these pairs still govern the labelled controls that keep the signal orange.',
   pairs: [
   {
     id: 'action-label',

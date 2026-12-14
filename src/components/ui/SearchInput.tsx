@@ -34,7 +34,7 @@ export function SearchInput({
         value={value}
         placeholder={placeholder}
         onChange={(e) => onChange(e.target.value)}
-        className="h-8 w-full rounded-sm border border-line bg-[var(--input-bg)] pl-8 pr-16 text-13 text-fg-primary placeholder:text-fg-muted transition-colors duration-100 ease-enter hover:border-line-strong [&::-webkit-search-cancel-button]:hidden" />
+        className="h-8 w-full rounded-sm border border-line bg-[var(--input-bg)] pl-8 pr-16 text-13 text-fg-primary placeholder:text-fg-muted transition-colors duration-100 ease-enter hover:border-line-strong focus:border-[var(--field-focus-border)] focus:shadow-[0_0_0_3px_var(--field-focus-halo)] focus:outline-none [&::-webkit-search-cancel-button]:hidden" />
       
       {value ?
       <button

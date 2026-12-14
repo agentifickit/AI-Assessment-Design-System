@@ -29,12 +29,12 @@ export function ColorPage() {
       <PageHeader
         eyebrow="Foundations"
         title="Colour"
-        intro="Warm neutrals carry the interface. One signal orange carries action. Every other hue is categorical — it tells you what kind of thing you are looking at, never how good it is." />
+        intro="Cool neutrals carry the interface. One signal orange carries action. Every other hue is categorical — it tells you what kind of thing you are looking at, never how good it is." />
       
 
       <DocSection
         title="Neutral ramp"
-        description="Built on a warm cast so long reading sessions stay comfortable and the interface reads as instrumentation rather than generic SaaS.">
+        description="The website's blue-grey at the old warm ramp's lightness steps, so every contrast holds step for step and the product and the website share one grey (2026-12-04).">
         
         <div className="mb-3 flex overflow-hidden rounded-md border border-line">
           {primitiveNeutral.map((n) =>

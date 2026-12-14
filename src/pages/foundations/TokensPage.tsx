@@ -58,7 +58,7 @@ export function TokensPage() {
         
         <pre className="scroll-panel overflow-x-auto rounded-md border border-line bg-surface-sunken p-4 font-mono text-xs leading-6 text-fg-secondary">
 {`:root {                        /* tier 1 + tier 2 light */
-  --orange-500: #f6521f;
+  --orange-500: #ff4c00;
   --accent-solid: var(--orange-500);
   --btn-primary-bg: var(--accent-solid);   /* tier 3 */
 }

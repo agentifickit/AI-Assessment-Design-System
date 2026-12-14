@@ -47,7 +47,7 @@ export function InlineNameInput({ initial, label, onDone, className }: InlineNam
       }}
       className={cn(
         'h-6 min-w-0 rounded-sm border border-line-strong bg-surface px-1 text-13 font-medium text-fg-primary',
-        'focus-visible:outline-offset-0',
+        'focus:border-[var(--field-focus-border)] focus:shadow-[0_0_0_3px_var(--field-focus-halo)] focus:outline-none',
         className
       )} />);
 
